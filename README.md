@@ -1,20 +1,22 @@
-# 🚀 Hi there, I'm Sahil Shaikh  
+# 👋 Hi, I'm Sahil Shaikh
+CSE undergraduate at NIT Raipur | Full-stack MERN developer | Competitive programmer
 
-💻 CSE Undergraduate at NIT Raipur  
-🌱 Full Stack MERN Developer | Competitive Programmer  
-⚡ Passionate about building scalable web apps & solving DSA problems  
+I enjoy building scalable web apps and solving DSA problems.
 
 ---
 
-## 👨‍💻 About Me  
+## 👨‍💻 About Me
 
-- 🎓 B.Tech in Computer Science & Engineering (2023 – 2027)  
-- 🏫 Studying at NIT Raipur  
-- 💡 Interested in Full Stack Development, Backend Systems, and Problem Solving  
-- 🧠 Solved DSA problems on LeetCode & Codeforces  
-- 🏆 LeetCode Knight with max rating **1857**  
-- 🌍 Love building real-world projects using the MERN stack  
+- 🎓 B.Tech in Computer Science & Engineering, NIT Raipur (2023–2027)
+- 💡 Interested in full-stack development, backend systems and problem solving
+- 🧠 Solved DSA problems on LeetCode and Codeforces; LeetCode Knight with max rating 1857
+- 🌍 Love building real-world projects with the MERN stack
 
+---
+## 🚀 Selected projects
+
+- [Foody-zone website](https://github.com/Sahil-Shaikh10415/Foody-zone-website) — TypeScript
+- [Snake game website](https://github.com/Sahil-Shaikh10415/Snake-game-website) — JavaScript
 ---
 
 ## 🛠️ Tech Stack  
